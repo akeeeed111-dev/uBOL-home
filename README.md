@@ -42,4 +42,4 @@ uBOL exposes settings that can be defined by administrators through [managed sto
 
 ## Frequently Asked Questions (FAQ)
 
-For more information, check the [_Wiki_](https://github.com/uBlockOrigin/uBOL-home/wiki/Frequently-asked-questions-(FAQ)).
+For more information, check the [_Wiki_](https://github.com/uBlockOrigin/uBOL-home//wiki/Frequently-asked-questions-(FAQ)).
